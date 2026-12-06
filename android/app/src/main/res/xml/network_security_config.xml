@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Android bloquea por defecto las conexiones sin cifrar (ws://, http://).
+  Deko solo las permite hacia el propio celular, que por USB es el túnel
+  de `adb reverse` hacia la PC. El modo WiFi (fase 7) se configura aparte.
+-->
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">localhost</domain>
+        <domain includeSubdomains="false">127.0.0.1</domain>
+    </domain-config>
+</network-security-config>

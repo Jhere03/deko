@@ -1,10 +1,15 @@
 """Punto de entrada: `py -3.15 -m deko` desde la carpeta pc/."""
 
-from deko import __version__
+import asyncio
+
+from deko.server import log, run
 
 
 def main() -> None:
-    print(f"deko {__version__} - Hola desde la PC")
+    try:
+        asyncio.run(run())
+    except KeyboardInterrupt:
+        log("Servidor detenido.")
 
 
 if __name__ == "__main__":
