@@ -1,0 +1,22 @@
+# --- Python (pc/) ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.spec
+
+# --- Android / Gradle (android/) ---
+.gradle/
+.kotlin/
+local.properties
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# --- Sistema ---
+.DS_Store
+Thumbs.db

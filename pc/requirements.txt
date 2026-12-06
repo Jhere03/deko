@@ -1,0 +1,8 @@
+PySide6
+websockets
+aiohttp
+pywin32
+pycaw
+psutil
+Pillow
+pyinstaller

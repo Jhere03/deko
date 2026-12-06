@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fondo oscuro desde el primer frame, para que no se vea un destello blanco al abrir. -->
+    <style name="Theme.Deko" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/deko_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+    <color name="deko_bg">#FF0A0B0E</color>
+</resources>
